@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NearFix
 
 NearFix is a Pakistani local services marketplace built with Next.js App
@@ -24,3 +25,7 @@ To create or update an administrator account, set `ADMIN_EMAIL` and
 before running the seed command. The admin portal is available at
 `http://localhost:3000/dashboard/admin`; administrator sign-in is at
 `http://localhost:3000/admin/login`.
+=======
+# nearfix
+NearFix is a modern local-services marketplace that connects customers with trusted service professionals. Discover, compare, and book nearby experts for home services, with a focus on Sindh, Pakistan
+>>>>>>> 4f6fd5189761bbb9ae93c902252518f24eea1c6a
